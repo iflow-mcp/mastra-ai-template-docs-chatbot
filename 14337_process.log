@@ -1,0 +1,18 @@
+[2026-03-03] 步骤1：获取项目 - Fork和克隆成功
+  github_url: mastra-ai/template-docs-chatbot
+  fork_github_url: https://github.com/iflow-mcp/mastra-ai-template-docs-chatbot
+  name: mastra-ai-template-docs-chatbot
+
+[2026-03-03] 步骤2：阅读代码 - 项目分析完成
+  项目类型: MCP服务端项目
+  支持协议: SSE, stdio
+  编程语言: nodejs
+  SDK: @mastra/mcp
+  合规性: 符合npm合规政策
+
+[2026-03-03] 步骤3：本地测试 - 完成
+  构建成功: ✓
+  本地测试成功: ✓
+  检测到工具数量: 1 (docsTool)
+  包名: @iflow-mcp/mastra-ai-docs-chatbot
+  启动命令: npx -y tsx src/mcp-server/server.ts
